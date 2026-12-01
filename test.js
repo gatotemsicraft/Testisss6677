@@ -4,7 +4,7 @@ import { sleep } from 'k6';
 export const options = {
   // Atur jumlah "user" (Virtual Users) dan durasi serangan/tes
   vus: 67000,          
-  duration: '5m',  
+  duration: '10m',  
 };
 
 export default function () {
