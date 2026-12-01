@@ -9,6 +9,6 @@ export const options = {
 
 export default function () {
   // Ganti URL di bawah ini dengan URL web kamu
-  http.get('https://presensi.sage.my.id/daftar-tester');
+  http.get('presensi.sage.my.id');
   sleep(0); // Jeda sangat singkat agar request terus menerus
 }
